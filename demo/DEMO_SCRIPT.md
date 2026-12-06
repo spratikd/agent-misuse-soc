@@ -12,7 +12,7 @@ customer list and Splunk flagged it with R1, R2 and R5. Each agent step takes ab
 
 3. Terminal tab 2:
 
-       cd ~/Desktop/claude_sht/agent-misuse-soc
+       cd agent-misuse-soc        # the folder where you cloned this repo
        /Applications/Splunk/bin/splunk start
        ./demo/demo.sh check
 

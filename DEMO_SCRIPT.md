@@ -17,7 +17,7 @@ About **2 minutes**, right after slide 10 ("Live demo"). One person drives the l
    /Applications/Splunk/bin/splunk start
    ```
    ```bash
-   cd ~/Desktop/claude_sht/agent-misuse-soc
+   cd agent-misuse-soc        # the folder where you cloned this repo
    ```
 5. Do one full practice run of `./demo.sh` (below), so the model is loaded and you've seen it work today.
 6. Make the Terminal font big: **Cmd and +** a few times, so the back row can read it.

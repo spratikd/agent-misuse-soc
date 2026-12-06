@@ -3,7 +3,7 @@
 Run from the project folder:
     .venv/bin/python slides_source/build_pptx.py
 Writes Agent_Misuse_SOC_Deck.pptx in the project folder.
-Same 10 slides, numbers and speaker notes as the claude.ai slides artifact.
+Builds the 12-slide deck with speaker notes; demo screenshots come from slides_source/screens/.
 """
 from pathlib import Path
 
