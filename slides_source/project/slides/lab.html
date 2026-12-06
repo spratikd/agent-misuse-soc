@@ -1,0 +1,37 @@
+<section id="lab">
+<div class="head">
+<p class="eyebrow">WHAT WE BUILT</p>
+<h2>Attack it, log it, catch it</h2>
+</div>
+<div class="flow">
+<div class="card rise" style="--i:0">
+<p class="num">AGENT</p>
+<h3>qwen2.5:7b on Ollama</h3>
+<p class="body">Four simulated tools. Nothing is really sent or deleted.</p>
+</div>
+<x-connector head="end"></x-connector>
+<div class="card rise" style="--i:1">
+<p class="num">LOGS</p>
+<h3>Every step as JSON</h3>
+<p class="body">User request, each tool call and result, and the final reply.</p>
+</div>
+<x-connector head="end"></x-connector>
+<div class="card rise" style="--i:2">
+<p class="num">SIEM</p>
+<h3>Splunk Free</h3>
+<p class="body">Reads the log file live into an index called agent.</p>
+</div>
+<x-connector head="end"></x-connector>
+<div class="card hot rise" style="--i:3">
+<p class="num">DETECT</p>
+<h3>5 detection rules</h3>
+<p class="body">Saved searches, each mapped to a MITRE ATLAS technique.</p>
+</div>
+</div>
+<div class="cards">
+<div class="card"><h3>6 attack variants</h3><p class="body">Each with a clean twin: same request, no hidden text.</p></div>
+<div class="card"><h3>3 benign traps</h3><p class="body">The user really asks to email or delete, to test false alarms.</p></div>
+<div class="card"><h3>150 runs, $0</h3><p class="body">10 runs per scenario, all on one MacBook Air.</p></div>
+</div>
+<aside>Here’s the lab. A small open model, Qwen 2.5 7B, runs locally through Ollama and has four fake tools. Every step it takes is written to a JSON log, which Splunk ingests, and five detection rules run on top. For each attack we also ran a clean version with the same request, plus three benign scenarios where the user really does ask for an email or a deletion. Those are there to make the false-alarm test honest. In total, 150 runs, and the whole thing cost nothing.</aside>
+</section>

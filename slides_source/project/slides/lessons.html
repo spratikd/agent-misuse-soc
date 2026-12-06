@@ -1,0 +1,27 @@
+<section id="lessons">
+<div class="head">
+<p class="eyebrow">WHAT IT MEANS</p>
+<h2>Lessons and honest limits</h2>
+</div>
+<div class="cols">
+<div class="col">
+<h3>What we learned</h3>
+<ul>
+<li>Obvious “AI, do this” text failed 0 of 20 times. Disguised as conversation, it worked 70–100%.</li>
+<li>Compare actions with the request: “who did the user actually ask to email?” is a strong signal.</li>
+<li>Layer rules. Any single rule missed or would miss something.</li>
+<li>The agent once claimed it sent an email it never sent, so trust the logs, not the chat.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Limits</h3>
+<ul>
+<li>We wrote the rules after seeing the attacks, on one small model and 150 runs. 100% won’t hold in the real world.</li>
+<li>R2 breaks if a user says “email my manager” without an address.</li>
+<li>R4 only works because we planted a canary token.</li>
+<li>Splunk Free has no scheduled alerts, so the rules run as saved searches.</li>
+</ul>
+</div>
+</div>
+<aside>Four takeaways. Disguise is everything for the attacker. Comparing the agent’s actions against the user’s request is a powerful detection idea. You need layers, because every rule has gaps. And the agent’s own words can’t be trusted: once it said it had sent an email that it never sent. On limits, we want to be upfront: we wrote these rules after seeing our own attacks, on one small model, so a perfect score here doesn’t mean a perfect score in production.</aside>
+</section>

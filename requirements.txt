@@ -1,0 +1,4 @@
+# Python 3.11+ (tested on 3.15). The model itself runs in Ollama: https://ollama.com
+ollama==0.6.3          # agent.py - talks to the local qwen2.5:7b model
+matplotlib==3.11.2     # score_results.py - results chart
+python-pptx==1.0.2     # slides_source/build_pptx.py - PowerPoint deck (optional)

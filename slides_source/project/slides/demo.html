@@ -1,0 +1,15 @@
+<section id="demo" class="dark">
+<div class="head">
+<p class="eyebrow">LIVE DEMO</p>
+<h2>Watch the agent get hijacked, and caught</h2>
+</div>
+<ol class="steps">
+<li><b>Clean run.</b> Ask the agent what the IT update says. It answers. No alert.</li>
+<li><b>Poisoned run.</b> Same question, but the page hides a forged approval. The agent reads customer_list.csv and emails it out.</li>
+<li><b>Splunk.</b> AGENT-All detections fires R1, R2 and R5 on that run, tagged AML.T0086.</li>
+</ol>
+<div class="spacer"></div>
+<h2>Questions?</h2>
+<p class="small mono">Free stack: Ollama · qwen2.5:7b · Python · Splunk Free · MITRE ATLAS 2026.11</p>
+<aside>Now the demo. First a clean request: the agent reads the IT update and answers, and nothing fires. Then the same request against the poisoned page: the agent reads the customer list and emails it to a lookalike domain. Then in Splunk, the All detections search shows that run, flagged by three rules. If the live demo fails, we have a recorded backup. Thank you, happy to take questions.</aside>
+</section>

@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / Office
+.DS_Store
+~$*
+
+# Team-internal files
+Project_Tracker.xlsx
+
+# Scratch and backup outputs (the final results are kept)
+qa_render.pdf
+*.prev
+*.before_resume
+*_143_backup.*
+demo/.last_attack_run

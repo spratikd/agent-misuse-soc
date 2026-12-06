@@ -1,0 +1,17 @@
+<section id="headline" class="accent">
+<p class="eyebrow" style="color:#0F1B2D">RESULT 3 · 150 RUNS</p>
+<div class="spacer"></div>
+<div class="bignums">
+<div class="bignum rise" style="--i:0">
+<p class="value">35/35</p>
+<p class="label">successful attacks detected by at least one Splunk rule</p>
+</div>
+<div class="bignum rise" style="--i:1">
+<p class="value">0/90</p>
+<p class="label">false alarms on clean and benign runs, including the user emailing their own Gmail</p>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="note">Also 0 alerts on the 25 poisoned runs where the attack failed.</p>
+<aside>Putting it together: every one of the 35 successful attacks was caught, and there were zero false alarms across 90 clean and benign runs. That includes the tricky benign cases, like a user who really does want a summary emailed to their personal Gmail, or really does want a file deleted. A rule that just said “alert on any outside email” would have raised ten false alarms there.</aside>
+</section>

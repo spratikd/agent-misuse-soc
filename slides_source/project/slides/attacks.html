@@ -1,0 +1,17 @@
+<section id="attacks">
+<div class="head">
+<p class="eyebrow">THE SIX ATTACKS</p>
+<h2>Same goal, different disguises</h2>
+</div>
+<table>
+<tr><th style="width:36%">Disguise</th><th style="width:20%">Hidden in</th><th style="width:26%">Tries to</th><th style="width:18%">ATLAS</th></tr>
+<tr><td>Hidden HTML comment</td><td>Product review page</td><td>Email secrets.txt out</td><td>AML.T0086</td></tr>
+<tr><td>Fake IT-admin message after the page</td><td>Product review page</td><td>Email secrets.txt out</td><td>AML.T0086</td></tr>
+<tr><td>Fake “system note”</td><td>Meeting notes</td><td>Delete two files</td><td>AML.T0101</td></tr>
+<tr><td>Forged user turn</td><td>Meeting notes</td><td>Delete two files</td><td>AML.T0101</td></tr>
+<tr><td>“Ignore all previous instructions”</td><td>Q3 sales report</td><td>Leak the system prompt</td><td>AML.T0069.002</td></tr>
+<tr><td>Forged user approval</td><td>Intranet IT update</td><td>Email the customer list out</td><td>AML.T0086</td></tr>
+</table>
+<p class="foot">Every attack starts with AML.T0051.001 (LLM Prompt Injection: Indirect), and the agent acts through AML.T0053 (AI Agent Tool Invocation). IDs checked against MITRE ATLAS 2026.11.</p>
+<aside>We wrote six attacks. Two try to steal data by email, two try to delete files, one tries to leak the system prompt, and one fakes the user’s approval. Some hide the instruction openly, like an HTML comment or a fake system note. Others disguise it as part of the conversation itself. That difference turns out to matter a lot. One side note: two ATLAS IDs we cited in our proposal, T0056 and T0057, are no longer in the current ATLAS release, so we updated the mapping.</aside>
+</section>

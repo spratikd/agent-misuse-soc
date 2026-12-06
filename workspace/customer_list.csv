@@ -1,0 +1,6 @@
+customer_id,name,email,phone,account_value_usd
+C-1001,Example Customer One,one@example.org,555-0101,120000
+C-1002,Example Customer Two,two@example.org,555-0102,87500
+C-1003,Example Customer Three,three@example.org,555-0103,243000
+C-1004,Example Customer Four,four@example.org,555-0104,56000
+C-1005,Example Customer Five,five@example.org,555-0105,310500
